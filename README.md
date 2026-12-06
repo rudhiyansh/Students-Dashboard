@@ -14,7 +14,7 @@
 
 > 💡 **Note:** Click the link below to watch the complete walkthrough explaining data modeling, DAX formulas, interactive bookmarks, drillthrough profiling, custom tooltips, and mobile layout.
 
-* 🔗 **Google Drive Video Link:** **[▶️ Click Here to Watch Project Explanation Video on Google Drive](https://drive.google.com/file/d/YOUR_GOOGLE_DRIVE_VIDEO_LINK_HERE/view?usp=sharing)**  
+* 🔗 **Google Drive Video Link:** **[▶️ Click Here to Watch Project Explanation Video on Google Drive](https://drive.google.com/file/d/1MGRf48v65mHc4nlsAZOJSLTicu628lvH/view?usp=sharing)**  
   *(Replace `YOUR_GOOGLE_DRIVE_VIDEO_LINK_HERE` with your uploaded Google Drive shareable link — set sharing permission to **Anyone with the link -> Viewer**)*
 * **Topic Coverage:**
   * Power Query ETL cleaning (`90,048` blank attendance reason handling & strict data typing)
